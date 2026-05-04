@@ -1,0 +1,14 @@
+/Users/teenudeekshith/Desktop/GenSparkTrainingAssignments/SimpleNotificationSystem/bin/Debug/net10.0/SimpleNotificationSystem
+/Users/teenudeekshith/Desktop/GenSparkTrainingAssignments/SimpleNotificationSystem/bin/Debug/net10.0/SimpleNotificationSystem.deps.json
+/Users/teenudeekshith/Desktop/GenSparkTrainingAssignments/SimpleNotificationSystem/bin/Debug/net10.0/SimpleNotificationSystem.runtimeconfig.json
+/Users/teenudeekshith/Desktop/GenSparkTrainingAssignments/SimpleNotificationSystem/bin/Debug/net10.0/SimpleNotificationSystem.dll
+/Users/teenudeekshith/Desktop/GenSparkTrainingAssignments/SimpleNotificationSystem/bin/Debug/net10.0/SimpleNotificationSystem.pdb
+/Users/teenudeekshith/Desktop/GenSparkTrainingAssignments/SimpleNotificationSystem/obj/Debug/net10.0/SimpleNotificationSystem.GeneratedMSBuildEditorConfig.editorconfig
+/Users/teenudeekshith/Desktop/GenSparkTrainingAssignments/SimpleNotificationSystem/obj/Debug/net10.0/SimpleNotificationSystem.AssemblyInfoInputs.cache
+/Users/teenudeekshith/Desktop/GenSparkTrainingAssignments/SimpleNotificationSystem/obj/Debug/net10.0/SimpleNotificationSystem.AssemblyInfo.cs
+/Users/teenudeekshith/Desktop/GenSparkTrainingAssignments/SimpleNotificationSystem/obj/Debug/net10.0/SimpleNotificationSystem.csproj.CoreCompileInputs.cache
+/Users/teenudeekshith/Desktop/GenSparkTrainingAssignments/SimpleNotificationSystem/obj/Debug/net10.0/SimpleNotificationSystem.dll
+/Users/teenudeekshith/Desktop/GenSparkTrainingAssignments/SimpleNotificationSystem/obj/Debug/net10.0/refint/SimpleNotificationSystem.dll
+/Users/teenudeekshith/Desktop/GenSparkTrainingAssignments/SimpleNotificationSystem/obj/Debug/net10.0/SimpleNotificationSystem.pdb
+/Users/teenudeekshith/Desktop/GenSparkTrainingAssignments/SimpleNotificationSystem/obj/Debug/net10.0/SimpleNotificationSystem.genruntimeconfig.cache
+/Users/teenudeekshith/Desktop/GenSparkTrainingAssignments/SimpleNotificationSystem/obj/Debug/net10.0/ref/SimpleNotificationSystem.dll
