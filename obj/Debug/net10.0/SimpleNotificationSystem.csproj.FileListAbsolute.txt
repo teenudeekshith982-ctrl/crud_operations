@@ -12,3 +12,4 @@
 /Users/teenudeekshith/Desktop/GenSparkTrainingAssignments/SimpleNotificationSystem/obj/Debug/net10.0/SimpleNotificationSystem.pdb
 /Users/teenudeekshith/Desktop/GenSparkTrainingAssignments/SimpleNotificationSystem/obj/Debug/net10.0/SimpleNotificationSystem.genruntimeconfig.cache
 /Users/teenudeekshith/Desktop/GenSparkTrainingAssignments/SimpleNotificationSystem/obj/Debug/net10.0/ref/SimpleNotificationSystem.dll
+/Users/teenudeekshith/Desktop/GenSparkTrainingAssignments/SimpleNotificationSystem/obj/Debug/net10.0/SimpleNotificationSystem.sourcelink.json
